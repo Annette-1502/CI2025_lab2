@@ -1,0 +1,2 @@
+problem,n_cities,best_cost,tour,expanded_states,time_sec
+problem_r1_10.npy,10,184.27344079993895,"[0, 4, 5, 3, 6, 2, 9, 7, 1, 8, 0]",1349290,10.444

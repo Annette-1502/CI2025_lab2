@@ -1,0 +1,16 @@
+file,shape,dtype,negative,diagonal_zero,symmetric,triangle_inequality
+problem_g_10.npy,"(10, 10)",float64,False,True,True,True
+problem_g_100.npy,"(100, 100)",float64,False,True,True,True
+problem_g_1000.npy,"(1000, 1000)",float64,False,True,True,True
+problem_g_20.npy,"(20, 20)",float64,False,True,True,True
+problem_g_200.npy,"(200, 200)",float64,False,True,True,True
+problem_g_50.npy,"(50, 50)",float64,False,True,True,True
+problem_g_500.npy,"(500, 500)",float64,False,True,True,True
+problem_r1_10.npy,"(10, 10)",float64,False,True,False,False
+problem_r1_100.npy,"(100, 100)",float64,False,True,False,False
+problem_r1_1000.npy,"(1000, 1000)",float64,False,True,False,False
+problem_r1_20.npy,"(20, 20)",float64,False,True,False,False
+problem_r1_200.npy,"(200, 200)",float64,False,True,False,False
+problem_r1_50.npy,"(50, 50)",float64,False,True,False,False
+problem_r1_500.npy,"(500, 500)",float64,False,True,False,False
+test_problem.npy,"(20, 20)",float64,False,True,True,True

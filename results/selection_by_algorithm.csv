@@ -1,0 +1,211 @@
+algorithm,selection,problem,final_cost,generations
+Steady-State GA (μ+λ),Roulette Wheel,problem_g_10.npy,1497.6636482252907,200
+Steady-State GA (μ+λ),Rank-Based,problem_g_10.npy,1497.6636482252907,200
+Steady-State GA (μ+λ),Tournament,problem_g_10.npy,1497.6636482252907,200
+Steady-State GA (μ+λ),Uniform,problem_g_10.npy,1497.6636482252907,200
+Steady-State GA (μ+λ),Sigma-Scaling,problem_g_10.npy,1497.6636482252907,200
+Steady-State GA (μ+λ),Roulette Wheel,problem_g_100.npy,12450.189169328578,200
+Steady-State GA (μ+λ),Rank-Based,problem_g_100.npy,12020.832579798272,200
+Steady-State GA (μ+λ),Tournament,problem_g_100.npy,11014.220133145871,200
+Steady-State GA (μ+λ),Uniform,problem_g_100.npy,13048.3321855241,200
+Steady-State GA (μ+λ),Sigma-Scaling,problem_g_100.npy,11420.744669780568,200
+Steady-State GA (μ+λ),Roulette Wheel,problem_g_1000.npy,208421.8151855643,200
+Steady-State GA (μ+λ),Rank-Based,problem_g_1000.npy,197671.92327264315,200
+Steady-State GA (μ+λ),Tournament,problem_g_1000.npy,193859.2101717082,200
+Steady-State GA (μ+λ),Uniform,problem_g_1000.npy,207967.1371416712,200
+Steady-State GA (μ+λ),Sigma-Scaling,problem_g_1000.npy,199987.38898408203,200
+Steady-State GA (μ+λ),Roulette Wheel,problem_g_20.npy,1810.8472774273075,200
+Steady-State GA (μ+λ),Rank-Based,problem_g_20.npy,2094.7146247775404,200
+Steady-State GA (μ+λ),Tournament,problem_g_20.npy,2133.3969888057586,200
+Steady-State GA (μ+λ),Uniform,problem_g_20.npy,1880.232201942612,200
+Steady-State GA (μ+λ),Sigma-Scaling,problem_g_20.npy,1832.7971803176765,200
+Steady-State GA (μ+λ),Roulette Wheel,problem_g_200.npy,31910.081440159538,200
+Steady-State GA (μ+λ),Rank-Based,problem_g_200.npy,26833.37246543915,200
+Steady-State GA (μ+λ),Tournament,problem_g_200.npy,26956.55938775989,200
+Steady-State GA (μ+λ),Uniform,problem_g_200.npy,33068.35729132033,200
+Steady-State GA (μ+λ),Sigma-Scaling,problem_g_200.npy,28925.70143996357,200
+Steady-State GA (μ+λ),Roulette Wheel,problem_g_50.npy,5029.634492692475,200
+Steady-State GA (μ+λ),Rank-Based,problem_g_50.npy,4538.90025607993,200
+Steady-State GA (μ+λ),Tournament,problem_g_50.npy,4107.239245791783,200
+Steady-State GA (μ+λ),Uniform,problem_g_50.npy,4508.28346184924,200
+Steady-State GA (μ+λ),Sigma-Scaling,problem_g_50.npy,4270.76276953528,200
+Steady-State GA (μ+λ),Roulette Wheel,problem_g_500.npy,91946.06179289032,200
+Steady-State GA (μ+λ),Rank-Based,problem_g_500.npy,88440.27213432976,200
+Steady-State GA (μ+λ),Tournament,problem_g_500.npy,81982.85692119772,200
+Steady-State GA (μ+λ),Uniform,problem_g_500.npy,94137.40565040463,200
+Steady-State GA (μ+λ),Sigma-Scaling,problem_g_500.npy,88631.19539812027,200
+Steady-State GA (μ+λ),Roulette Wheel,problem_r1_10.npy,184.27344079993898,200
+Steady-State GA (μ+λ),Rank-Based,problem_r1_10.npy,184.27344079993895,200
+Steady-State GA (μ+λ),Tournament,problem_r1_10.npy,184.27344079993895,200
+Steady-State GA (μ+λ),Uniform,problem_r1_10.npy,184.27344079993895,200
+Steady-State GA (μ+λ),Sigma-Scaling,problem_r1_10.npy,184.27344079993898,200
+Steady-State GA (μ+λ),Roulette Wheel,problem_r1_100.npy,2607.105012409542,200
+Steady-State GA (μ+λ),Rank-Based,problem_r1_100.npy,2393.1029099094703,200
+Steady-State GA (μ+λ),Tournament,problem_r1_100.npy,2129.685924849324,200
+Steady-State GA (μ+λ),Uniform,problem_r1_100.npy,2536.0723236123035,200
+Steady-State GA (μ+λ),Sigma-Scaling,problem_r1_100.npy,2351.7043760802662,200
+Steady-State GA (μ+λ),Roulette Wheel,problem_r1_1000.npy,39188.25272552741,200
+Steady-State GA (μ+λ),Rank-Based,problem_r1_1000.npy,38312.50057328439,200
+Steady-State GA (μ+λ),Tournament,problem_r1_1000.npy,36600.96832352221,200
+Steady-State GA (μ+λ),Uniform,problem_r1_1000.npy,39887.28214970893,200
+Steady-State GA (μ+λ),Sigma-Scaling,problem_r1_1000.npy,38037.84320662612,200
+Steady-State GA (μ+λ),Roulette Wheel,problem_r1_20.npy,376.406868652599,200
+Steady-State GA (μ+λ),Rank-Based,problem_r1_20.npy,372.81993493255953,200
+Steady-State GA (μ+λ),Tournament,problem_r1_20.npy,353.1987135189898,200
+Steady-State GA (μ+λ),Uniform,problem_r1_20.npy,391.92662955806475,200
+Steady-State GA (μ+λ),Sigma-Scaling,problem_r1_20.npy,393.8539075815214,200
+Steady-State GA (μ+λ),Roulette Wheel,problem_r1_200.npy,5759.258955427143,200
+Steady-State GA (μ+λ),Rank-Based,problem_r1_200.npy,5254.080139744712,200
+Steady-State GA (μ+λ),Tournament,problem_r1_200.npy,4725.873399560722,200
+Steady-State GA (μ+λ),Uniform,problem_r1_200.npy,5633.9075671455,200
+Steady-State GA (μ+λ),Sigma-Scaling,problem_r1_200.npy,5463.68568328994,200
+Steady-State GA (μ+λ),Roulette Wheel,problem_r1_50.npy,1090.119049658479,200
+Steady-State GA (μ+λ),Rank-Based,problem_r1_50.npy,1125.7439021375753,200
+Steady-State GA (μ+λ),Tournament,problem_r1_50.npy,1016.203619807518,200
+Steady-State GA (μ+λ),Uniform,problem_r1_50.npy,1020.7590814491286,200
+Steady-State GA (μ+λ),Sigma-Scaling,problem_r1_50.npy,893.8275789683873,200
+Steady-State GA (μ+λ),Roulette Wheel,problem_r1_500.npy,17310.811016609507,200
+Steady-State GA (μ+λ),Rank-Based,problem_r1_500.npy,16542.871676550978,200
+Steady-State GA (μ+λ),Tournament,problem_r1_500.npy,15332.728393670533,200
+Steady-State GA (μ+λ),Uniform,problem_r1_500.npy,17854.603251636174,200
+Steady-State GA (μ+λ),Sigma-Scaling,problem_r1_500.npy,16383.717075745657,200
+Generational GA (SGA),Roulette Wheel,problem_g_10.npy,1497.6636482252907,200
+Generational GA (SGA),Rank-Based,problem_g_10.npy,1497.6636482252907,200
+Generational GA (SGA),Tournament,problem_g_10.npy,1497.6636482252907,200
+Generational GA (SGA),Uniform,problem_g_10.npy,1497.6636482252907,200
+Generational GA (SGA),Sigma-Scaling,problem_g_10.npy,1497.6636482252907,200
+Generational GA (SGA),Roulette Wheel,problem_g_100.npy,18220.779419688486,200
+Generational GA (SGA),Rank-Based,problem_g_100.npy,13066.459190556576,200
+Generational GA (SGA),Tournament,problem_g_100.npy,10135.247647012087,200
+Generational GA (SGA),Uniform,problem_g_100.npy,20205.534678433534,200
+Generational GA (SGA),Sigma-Scaling,problem_g_100.npy,13564.835985868924,200
+Generational GA (SGA),Roulette Wheel,problem_g_1000.npy,237326.15590437807,200
+Generational GA (SGA),Rank-Based,problem_g_1000.npy,191228.78180375503,200
+Generational GA (SGA),Tournament,problem_g_1000.npy,175943.28663354932,200
+Generational GA (SGA),Uniform,problem_g_1000.npy,239739.40130685837,200
+Generational GA (SGA),Sigma-Scaling,problem_g_1000.npy,193087.22725652464,200
+Generational GA (SGA),Roulette Wheel,problem_g_20.npy,2825.800583214072,200
+Generational GA (SGA),Rank-Based,problem_g_20.npy,2203.65194730893,200
+Generational GA (SGA),Tournament,problem_g_20.npy,1788.8048752787745,200
+Generational GA (SGA),Uniform,problem_g_20.npy,2791.2202148115207,200
+Generational GA (SGA),Sigma-Scaling,problem_g_20.npy,2312.0691026315244,200
+Generational GA (SGA),Roulette Wheel,problem_g_200.npy,41584.70413060232,200
+Generational GA (SGA),Rank-Based,problem_g_200.npy,32574.74427099198,200
+Generational GA (SGA),Tournament,problem_g_200.npy,24158.023565769974,200
+Generational GA (SGA),Uniform,problem_g_200.npy,43383.70782557929,200
+Generational GA (SGA),Sigma-Scaling,problem_g_200.npy,33981.99727028518,200
+Generational GA (SGA),Roulette Wheel,problem_g_50.npy,7021.2553765579505,200
+Generational GA (SGA),Rank-Based,problem_g_50.npy,5706.426607541744,200
+Generational GA (SGA),Tournament,problem_g_50.npy,3845.121949033689,200
+Generational GA (SGA),Uniform,problem_g_50.npy,7408.765174799586,200
+Generational GA (SGA),Sigma-Scaling,problem_g_50.npy,5858.122475626598,200
+Generational GA (SGA),Roulette Wheel,problem_g_500.npy,112763.2092704382,200
+Generational GA (SGA),Rank-Based,problem_g_500.npy,86428.31218594174,200
+Generational GA (SGA),Tournament,problem_g_500.npy,73707.27919362637,200
+Generational GA (SGA),Uniform,problem_g_500.npy,113322.82763578897,200
+Generational GA (SGA),Sigma-Scaling,problem_g_500.npy,88828.91190484952,200
+Generational GA (SGA),Roulette Wheel,problem_r1_10.npy,193.98032693636256,200
+Generational GA (SGA),Rank-Based,problem_r1_10.npy,184.27344079993895,200
+Generational GA (SGA),Tournament,problem_r1_10.npy,184.27344079993895,200
+Generational GA (SGA),Uniform,problem_r1_10.npy,184.27344079993898,200
+Generational GA (SGA),Sigma-Scaling,problem_r1_10.npy,184.27344079993895,200
+Generational GA (SGA),Roulette Wheel,problem_r1_100.npy,3745.634284154705,200
+Generational GA (SGA),Rank-Based,problem_r1_100.npy,2635.7114234837136,200
+Generational GA (SGA),Tournament,problem_r1_100.npy,1899.385570752312,200
+Generational GA (SGA),Uniform,problem_r1_100.npy,3922.8587540652206,200
+Generational GA (SGA),Sigma-Scaling,problem_r1_100.npy,2649.17359682084,200
+Generational GA (SGA),Roulette Wheel,problem_r1_1000.npy,46094.2437746671,200
+Generational GA (SGA),Rank-Based,problem_r1_1000.npy,37386.90991841644,200
+Generational GA (SGA),Tournament,problem_r1_1000.npy,32984.50022180036,200
+Generational GA (SGA),Uniform,problem_r1_1000.npy,46734.21104829551,200
+Generational GA (SGA),Sigma-Scaling,problem_r1_1000.npy,37476.496311586525,200
+Generational GA (SGA),Roulette Wheel,problem_r1_20.npy,501.4049837275139,200
+Generational GA (SGA),Rank-Based,problem_r1_20.npy,467.37916354013043,200
+Generational GA (SGA),Tournament,problem_r1_20.npy,385.89147882329377,200
+Generational GA (SGA),Uniform,problem_r1_20.npy,495.9779299284383,200
+Generational GA (SGA),Sigma-Scaling,problem_r1_20.npy,441.9923935532337,200
+Generational GA (SGA),Roulette Wheel,problem_r1_200.npy,7870.881675685913,200
+Generational GA (SGA),Rank-Based,problem_r1_200.npy,5837.11850840342,200
+Generational GA (SGA),Tournament,problem_r1_200.npy,4543.60677207888,200
+Generational GA (SGA),Uniform,problem_r1_200.npy,8204.717021559576,200
+Generational GA (SGA),Sigma-Scaling,problem_r1_200.npy,5873.841632310597,200
+Generational GA (SGA),Roulette Wheel,problem_r1_50.npy,1505.868325932533,200
+Generational GA (SGA),Rank-Based,problem_r1_50.npy,1239.5154462606238,200
+Generational GA (SGA),Tournament,problem_r1_50.npy,872.473310834657,200
+Generational GA (SGA),Uniform,problem_r1_50.npy,1614.5576479722245,200
+Generational GA (SGA),Sigma-Scaling,problem_r1_50.npy,1119.9236579835638,200
+Generational GA (SGA),Roulette Wheel,problem_r1_500.npy,22273.575167694198,200
+Generational GA (SGA),Rank-Based,problem_r1_500.npy,16465.256438826775,200
+Generational GA (SGA),Tournament,problem_r1_500.npy,14359.384701599263,200
+Generational GA (SGA),Uniform,problem_r1_500.npy,22311.877485179783,200
+Generational GA (SGA),Sigma-Scaling,problem_r1_500.npy,17283.935326508436,200
+"Comma Strategy (μ,λ)",Roulette Wheel,problem_g_10.npy,1957.8835366255446,200
+"Comma Strategy (μ,λ)",Rank-Based,problem_g_10.npy,1497.6636482252907,200
+"Comma Strategy (μ,λ)",Tournament,problem_g_10.npy,1497.6636482252907,200
+"Comma Strategy (μ,λ)",Uniform,problem_g_10.npy,1976.0521087068278,200
+"Comma Strategy (μ,λ)",Sigma-Scaling,problem_g_10.npy,1497.6636482252907,200
+"Comma Strategy (μ,λ)",Roulette Wheel,problem_g_100.npy,17866.77845974167,200
+"Comma Strategy (μ,λ)",Rank-Based,problem_g_100.npy,13555.61427532191,200
+"Comma Strategy (μ,λ)",Tournament,problem_g_100.npy,8241.233184549743,200
+"Comma Strategy (μ,λ)",Uniform,problem_g_100.npy,18695.53003833798,200
+"Comma Strategy (μ,λ)",Sigma-Scaling,problem_g_100.npy,13538.781905579557,200
+"Comma Strategy (μ,λ)",Roulette Wheel,problem_g_1000.npy,198322.51116254108,200
+"Comma Strategy (μ,λ)",Rank-Based,problem_g_1000.npy,169522.85430471887,200
+"Comma Strategy (μ,λ)",Tournament,problem_g_1000.npy,156729.78175125996,200
+"Comma Strategy (μ,λ)",Uniform,problem_g_1000.npy,194713.35875114516,200
+"Comma Strategy (μ,λ)",Sigma-Scaling,problem_g_1000.npy,166284.19678409956,200
+"Comma Strategy (μ,λ)",Roulette Wheel,problem_g_20.npy,3107.83630001956,200
+"Comma Strategy (μ,λ)",Rank-Based,problem_g_20.npy,2205.8939856350603,200
+"Comma Strategy (μ,λ)",Tournament,problem_g_20.npy,1756.7636359438666,200
+"Comma Strategy (μ,λ)",Uniform,problem_g_20.npy,3182.3383995077747,200
+"Comma Strategy (μ,λ)",Sigma-Scaling,problem_g_20.npy,1893.3884501268026,200
+"Comma Strategy (μ,λ)",Roulette Wheel,problem_g_200.npy,37620.75110936094,200
+"Comma Strategy (μ,λ)",Rank-Based,problem_g_200.npy,25938.396357581074,200
+"Comma Strategy (μ,λ)",Tournament,problem_g_200.npy,19756.462047205,200
+"Comma Strategy (μ,λ)",Uniform,problem_g_200.npy,37754.75787080873,200
+"Comma Strategy (μ,λ)",Sigma-Scaling,problem_g_200.npy,26054.330756014635,200
+"Comma Strategy (μ,λ)",Roulette Wheel,problem_g_50.npy,7566.915879636138,200
+"Comma Strategy (μ,λ)",Rank-Based,problem_g_50.npy,5717.9385031672955,200
+"Comma Strategy (μ,λ)",Tournament,problem_g_50.npy,3570.4946724537103,200
+"Comma Strategy (μ,λ)",Uniform,problem_g_50.npy,8076.638057123734,200
+"Comma Strategy (μ,λ)",Sigma-Scaling,problem_g_50.npy,5137.807783097659,200
+"Comma Strategy (μ,λ)",Roulette Wheel,problem_g_500.npy,98422.82489432968,200
+"Comma Strategy (μ,λ)",Rank-Based,problem_g_500.npy,74100.3371809528,200
+"Comma Strategy (μ,λ)",Tournament,problem_g_500.npy,62222.310674486835,200
+"Comma Strategy (μ,λ)",Uniform,problem_g_500.npy,94248.84808136693,200
+"Comma Strategy (μ,λ)",Sigma-Scaling,problem_g_500.npy,71798.40075822713,200
+"Comma Strategy (μ,λ)",Roulette Wheel,problem_r1_10.npy,213.76273048497725,200
+"Comma Strategy (μ,λ)",Rank-Based,problem_r1_10.npy,184.27344079993895,200
+"Comma Strategy (μ,λ)",Tournament,problem_r1_10.npy,184.27344079993895,200
+"Comma Strategy (μ,λ)",Uniform,problem_r1_10.npy,184.27344079993898,200
+"Comma Strategy (μ,λ)",Sigma-Scaling,problem_r1_10.npy,184.27344079993898,200
+"Comma Strategy (μ,λ)",Roulette Wheel,problem_r1_100.npy,3562.372919193056,200
+"Comma Strategy (μ,λ)",Rank-Based,problem_r1_100.npy,2504.211370136815,200
+"Comma Strategy (μ,λ)",Tournament,problem_r1_100.npy,1621.819696375086,200
+"Comma Strategy (μ,λ)",Uniform,problem_r1_100.npy,3712.55344083309,200
+"Comma Strategy (μ,λ)",Sigma-Scaling,problem_r1_100.npy,2586.795039601753,200
+"Comma Strategy (μ,λ)",Roulette Wheel,problem_r1_1000.npy,39033.485095516095,200
+"Comma Strategy (μ,λ)",Rank-Based,problem_r1_1000.npy,32093.09379330927,200
+"Comma Strategy (μ,λ)",Tournament,problem_r1_1000.npy,29534.141172115746,200
+"Comma Strategy (μ,λ)",Uniform,problem_r1_1000.npy,38479.54401368905,200
+"Comma Strategy (μ,λ)",Sigma-Scaling,problem_r1_1000.npy,31837.765465948203,200
+"Comma Strategy (μ,λ)",Roulette Wheel,problem_r1_20.npy,510.98732892336477,200
+"Comma Strategy (μ,λ)",Rank-Based,problem_r1_20.npy,534.2958337967216,200
+"Comma Strategy (μ,λ)",Tournament,problem_r1_20.npy,354.70167551847743,200
+"Comma Strategy (μ,λ)",Uniform,problem_r1_20.npy,673.8060848704371,200
+"Comma Strategy (μ,λ)",Sigma-Scaling,problem_r1_20.npy,397.37021608154214,200
+"Comma Strategy (μ,λ)",Roulette Wheel,problem_r1_200.npy,7480.853076728032,200
+"Comma Strategy (μ,λ)",Rank-Based,problem_r1_200.npy,5154.777135737401,200
+"Comma Strategy (μ,λ)",Tournament,problem_r1_200.npy,4002.5153022683835,200
+"Comma Strategy (μ,λ)",Uniform,problem_r1_200.npy,7368.406287292817,200
+"Comma Strategy (μ,λ)",Sigma-Scaling,problem_r1_200.npy,5277.872577496438,200
+"Comma Strategy (μ,λ)",Roulette Wheel,problem_r1_50.npy,1630.731531662216,200
+"Comma Strategy (μ,λ)",Rank-Based,problem_r1_50.npy,1327.2506686148026,200
+"Comma Strategy (μ,λ)",Tournament,problem_r1_50.npy,764.5061043958094,200
+"Comma Strategy (μ,λ)",Uniform,problem_r1_50.npy,1633.5471973467606,200
+"Comma Strategy (μ,λ)",Sigma-Scaling,problem_r1_50.npy,1069.7875584272808,200
+"Comma Strategy (μ,λ)",Roulette Wheel,problem_r1_500.npy,19472.45068712298,200
+"Comma Strategy (μ,λ)",Rank-Based,problem_r1_500.npy,14179.593886132116,200
+"Comma Strategy (μ,λ)",Tournament,problem_r1_500.npy,12076.12997312908,200
+"Comma Strategy (μ,λ)",Uniform,problem_r1_500.npy,19088.85523762476,200
+"Comma Strategy (μ,λ)",Sigma-Scaling,problem_r1_500.npy,14171.188913665259,200

@@ -1,0 +1,57 @@
+problem,algorithm,final_cost,iterations
+problem_g_10.npy,Hill Climbing,1497.6636482252907,1001
+problem_g_10.npy,Steepest Ascent,1497.663648225291,7
+problem_g_10.npy,Simulated Annealing,1497.663648225291,2001
+problem_g_10.npy,Iterated Local Search,1497.6636482252907,51
+problem_g_100.npy,Hill Climbing,12654.548305117194,1001
+problem_g_100.npy,Steepest Ascent,11986.660922244504,52
+problem_g_100.npy,Simulated Annealing,11313.909900512366,2001
+problem_g_100.npy,Iterated Local Search,20204.435953650693,51
+problem_g_1000.npy,Hill Climbing,206431.54328075302,1001
+problem_g_1000.npy,Steepest Ascent,124973.77538947771,501
+problem_g_1000.npy,Simulated Annealing,177752.14234382188,2001
+problem_g_1000.npy,Iterated Local Search,240852.18879012665,51
+problem_g_20.npy,Hill Climbing,2123.7924724374534,1001
+problem_g_20.npy,Steepest Ascent,2473.1120771107107,11
+problem_g_20.npy,Simulated Annealing,2449.414792197305,2001
+problem_g_20.npy,Iterated Local Search,3107.1058081092588,51
+problem_g_200.npy,Hill Climbing,28309.315138590686,1001
+problem_g_200.npy,Steepest Ascent,22272.5163706915,129
+problem_g_200.npy,Simulated Annealing,25462.969170482887,2001
+problem_g_200.npy,Iterated Local Search,42811.39844017587,51
+problem_g_50.npy,Hill Climbing,5315.317770216664,1001
+problem_g_50.npy,Steepest Ascent,4261.655275758467,43
+problem_g_50.npy,Simulated Annealing,5088.24806507464,2001
+problem_g_50.npy,Iterated Local Search,7907.22698649139,51
+problem_g_500.npy,Hill Climbing,84895.44674560419,1001
+problem_g_500.npy,Steepest Ascent,69556.71268979443,201
+problem_g_500.npy,Simulated Annealing,80613.24746228021,2001
+problem_g_500.npy,Iterated Local Search,114032.8139871561,51
+problem_r1_10.npy,Hill Climbing,221.84724940561716,1001
+problem_r1_10.npy,Steepest Ascent,229.48392015641147,2
+problem_r1_10.npy,Simulated Annealing,196.6879490059535,2001
+problem_r1_10.npy,Iterated Local Search,199.07475772243694,51
+problem_r1_100.npy,Hill Climbing,2238.5346978011903,1001
+problem_r1_100.npy,Steepest Ascent,4249.493619484244,10
+problem_r1_100.npy,Simulated Annealing,2124.7169849691813,2001
+problem_r1_100.npy,Iterated Local Search,3796.008804648145,51
+problem_r1_1000.npy,Hill Climbing,37499.48775153235,1001
+problem_r1_1000.npy,Steepest Ascent,50614.99205730411,7
+problem_r1_1000.npy,Simulated Annealing,33750.68729665457,2001
+problem_r1_1000.npy,Iterated Local Search,47037.35504173224,51
+problem_r1_20.npy,Hill Climbing,412.1953337789547,1001
+problem_r1_20.npy,Steepest Ascent,581.2476078537265,9
+problem_r1_20.npy,Simulated Annealing,406.38438484023044,2001
+problem_r1_20.npy,Iterated Local Search,617.319626399819,51
+problem_r1_200.npy,Hill Climbing,5374.413435395029,1001
+problem_r1_200.npy,Steepest Ascent,9471.224347796615,9
+problem_r1_200.npy,Simulated Annealing,4923.748479508537,2001
+problem_r1_200.npy,Iterated Local Search,7956.621736551641,51
+problem_r1_50.npy,Hill Climbing,1056.7072901379674,1001
+problem_r1_50.npy,Steepest Ascent,1976.9761248082189,8
+problem_r1_50.npy,Simulated Annealing,1007.3062458246155,2001
+problem_r1_50.npy,Iterated Local Search,1689.0088509791467,51
+problem_r1_500.npy,Hill Climbing,15865.887109231846,1001
+problem_r1_500.npy,Steepest Ascent,24785.278881995724,8
+problem_r1_500.npy,Simulated Annealing,14706.638436717152,2001
+problem_r1_500.npy,Iterated Local Search,22601.793330336208,51

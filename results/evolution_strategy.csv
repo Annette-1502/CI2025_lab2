@@ -1,0 +1,43 @@
+problem,algorithm,final_cost,generations
+problem_g_10.npy,(μ+λ)-ES,1497.6636482252907,201
+problem_g_10.npy,"(μ,λ)-ES",1939.5243096819358,201
+problem_g_10.npy,Self-Adaptive σ-ES,1903.6234020912664,201
+problem_g_100.npy,(μ+λ)-ES,10826.603143724233,201
+problem_g_100.npy,"(μ,λ)-ES",20758.204656825026,201
+problem_g_100.npy,Self-Adaptive σ-ES,22585.806360147788,201
+problem_g_1000.npy,(μ+λ)-ES,171452.18549227432,201
+problem_g_1000.npy,"(μ,λ)-ES",209077.6407774345,201
+problem_g_1000.npy,Self-Adaptive σ-ES,246026.3497179226,201
+problem_g_20.npy,(μ+λ)-ES,1764.4396126568024,201
+problem_g_20.npy,"(μ,λ)-ES",3458.7545162230485,201
+problem_g_20.npy,Self-Adaptive σ-ES,3487.5799180047197,201
+problem_g_200.npy,(μ+λ)-ES,24603.673944836264,201
+problem_g_200.npy,"(μ,λ)-ES",42521.340236403434,201
+problem_g_200.npy,Self-Adaptive σ-ES,49358.64775820395,201
+problem_g_50.npy,(μ+λ)-ES,4074.9610562872444,201
+problem_g_50.npy,"(μ,λ)-ES",8829.159137600973,201
+problem_g_50.npy,Self-Adaptive σ-ES,9218.840094738855,201
+problem_g_500.npy,(μ+λ)-ES,74656.98212828512,201
+problem_g_500.npy,"(μ,λ)-ES",105401.27159658122,201
+problem_g_500.npy,Self-Adaptive σ-ES,122327.36955851445,201
+problem_r1_10.npy,(μ+λ)-ES,184.27344079993895,201
+problem_r1_10.npy,"(μ,λ)-ES",238.5662185586204,201
+problem_r1_10.npy,Self-Adaptive σ-ES,257.27132439960826,201
+problem_r1_100.npy,(μ+λ)-ES,2248.385826777164,201
+problem_r1_100.npy,"(μ,λ)-ES",3980.7559546681123,201
+problem_r1_100.npy,Self-Adaptive σ-ES,4776.255500487258,201
+problem_r1_1000.npy,(μ+λ)-ES,39449.98744460406,201
+problem_r1_1000.npy,"(μ,λ)-ES",41222.31755085934,201
+problem_r1_1000.npy,Self-Adaptive σ-ES,49789.508829198334,201
+problem_r1_20.npy,(μ+λ)-ES,337.2948721472556,201
+problem_r1_20.npy,"(μ,λ)-ES",688.0719975014028,201
+problem_r1_20.npy,Self-Adaptive σ-ES,803.4031636842103,201
+problem_r1_200.npy,(μ+λ)-ES,5374.648141767095,201
+problem_r1_200.npy,"(μ,λ)-ES",7935.911971605496,201
+problem_r1_200.npy,Self-Adaptive σ-ES,9324.491827113796,201
+problem_r1_50.npy,(μ+λ)-ES,922.8759650327876,201
+problem_r1_50.npy,"(μ,λ)-ES",1864.5843559994819,201
+problem_r1_50.npy,Self-Adaptive σ-ES,2097.690522847959,201
+problem_r1_500.npy,(μ+λ)-ES,16958.798699630042,201
+problem_r1_500.npy,"(μ,λ)-ES",21654.637793300844,201
+problem_r1_500.npy,Self-Adaptive σ-ES,24892.183194303565,201
