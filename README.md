@@ -45,7 +45,7 @@ Only the problems verified (**15**) as valid were used for all subsequent experi
 
 ### Implemented Algorithms
 
-<u>Evolution Strategies (ES)</u>
+<u>1)Evolution Strategies (ES)</u>
 
 Three main variants were implemented:
 
@@ -59,11 +59,11 @@ Best result obtained:
 - Final cost: 184.27
 - Generations: 201
 
-<u>Evolutionary Algorithms (GA)</u>
+<u>2)Evolutionary Algorithms (GA)</u>
 
 Two main strategies were implemented:
 
-- **Generational GA (SGA)***: the entire population is replaced at each generation.
+- **Generational GA (SGA)**: the entire population is replaced at each generation.
 - **Steady-State GA (μ+λ)**: retains a portion of the elite individuals between generations.
 
 Five selection strategies were tested
@@ -84,7 +84,7 @@ Best result obtained:
 
 All other selection methods produced very similar costs, with negligible differences.
 
-<u>Local Search Algorithms</u>
+<u>3)Local Search Algorithms</u>
 
 Four local search methods were implemented:
 - **Hill Climbing**
@@ -99,7 +99,20 @@ Best result obtained:
 - Final cost: 192.80
 - Iterations: 2001
 
-<u>Generic Search</u>
+<u>4)Hybrid and Self-Adaptive Approaches</u>
+
+Hybrid methods combining evolutionary heuristics with local refinement strategies were implemented, in particular:
+Adaptive Simulated Annealing, with adaptive cooling and reheating;
+Self-Adaptive Genetic Algorithm, dynamically adjusting the mutation rate.
+
+Best result obtained:
+
+- Algorithm: Adaptive Simulated Annealing
+- Problem: problem_r1_10.npy
+- Final cost: 192.80
+- Generations: 2001
+
+<u>5)Generic Search</u>
 
 A Generic Search method was implemented but applied only to the problem problem_r1_10.npy,
 as this instance consistently achieved the best performance across all other experiments.
