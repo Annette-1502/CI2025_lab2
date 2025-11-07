@@ -19,7 +19,7 @@ The experiments cover four main families of algorithms:
 
 ### Extension of the Original Code
 
-The *tsp.ipynb* file, originally provided by the instructor, was extended to:
+The *tsp.ipynb* file, originally provided by the professor, was extended to:
 
 1. automatically analyze all .npy matrices in the lab2 directory;
 
@@ -82,7 +82,7 @@ Best result obtained:
 - Final cost: 184.27
 - Generations: 200
 
-All other selection methods produced very similar costs, with negligible differences (<2%).
+All other selection methods produced very similar costs, with negligible differences.
 
 <u>Local Search Algorithms</u>
 
@@ -91,22 +91,6 @@ Four local search methods were implemented:
 - **Steepest Ascent Hill Climbing**
 - **Simulated Annealing**
 - **Iterated Local Search***
-
-Best result obtained:
-
-- Algorithm: Simulated Annealing
-- Problem: problem_r1_10.npy
-- Final cost: 192.80
-- Iterations: 2001
-
-<u>Local Search Algorithms</u>
-
-Four local search methods were implemented:
-
-- **Hill Climbing**
-- **Steepest Ascent Hill Climbing**
-- **Simulated Annealing**
-- **Iterated Local Search**
 
 Best result obtained:
 
@@ -232,15 +216,10 @@ The **best overall result for each problem size** is:
   - Best algorithm: **GA with Comma Strategy (μ,λ) + Tournament selection**  
   - Best final cost: ≈ **29534.14**
 
+On larger instances, the algorithm that systematically provides the best tours on r1\* is the **Genetic Algorithm with Comma Strategy (μ,λ) and Tournament selection**, outperforming Evolution Strategies, pure Local Search, and Hybrid (SA+GA) approaches.
+
 ---
 
-**Qualitative Conclusion**
 
-- r1 problems produce **numerically smaller tour costs** due to:
-  - a lower overall distance scale,
-  - a non-symmetric, non-triangular structure that introduces strong shortcuts,
-  - and, in the small *r1_10* case, a problem size that allows the algorithms to get very close to the global optimum.
 
-- Among all algorithms tested:
-  - on small instances (*r1_10*), **ES, GA and generic search** all reach essentially the same best cost (≈ 184.27), which strongly suggests optimality;
-  - on larger instances (100–1000 cities), the algorithm that systematically provides the best tours on r1\* is the **Genetic Algorithm with Comma Strategy (μ,λ) and Tournament selection**, outperforming Evolution Strategies, pure Local Search, and Hybrid (SA+GA) approaches.
+
